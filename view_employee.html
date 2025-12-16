@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="card p-4 shadow">
+<h4 class="fw-semibold">{{ emp[1] }}</h4>
+<hr>
+<p><b>ID:</b> {{ emp[0] }}</p>
+<p><b>Email:</b> {{ emp[2] }}</p>
+<p><b>Phone:</b> {{ emp[3] }}</p>
+<p><b>Department:</b> {{ emp[4] }}</p>
+<p><b>Designation:</b> {{ emp[5] }}</p>
+<p><b>Date Joined:</b> {{ emp[6] }}</p>
+
+<a href="/dashboard" class="btn btn-secondary">Back</a>
+</div>
+
+{% endblock %}
